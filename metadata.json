@@ -1,0 +1,5 @@
+{
+  "name": "Remix: RWTH Job Scraper",
+  "description": "Scrapes jobs from the RWTH Aachen job portal and uses Gemini to classify them by language requirement.",
+  "requestFramePermissions": []
+}
